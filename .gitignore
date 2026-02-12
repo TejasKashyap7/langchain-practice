@@ -6,3 +6,5 @@ Ekantik Project
 
 # vector db for YTChatBot
 vectorStore
+YTChatBot/yt_vectors
+YTChatBot/yt_dynamic_vectors
