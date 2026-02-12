@@ -1,0 +1,7 @@
+from langchain_groq import ChatGroq
+
+language_model = ChatGroq(
+    model="openai/gpt-oss-120b",
+    temperature=0.2,
+    max_tokens=512,
+)

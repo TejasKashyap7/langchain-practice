@@ -1,0 +1,64 @@
+
+LangChain Study Notes – Conversation Summary
+
+1.  Prompts Prompts are instructions given to an LLM. Types discussed:
+
+-   Dynamic prompts: Use variables like {text}.
+-   Role-based prompts: Assign a role to the LLM (e.g., expert,
+    teacher).
+-   Few-shot prompts: Provide examples before asking a new question.
+
+2.  PromptTemplate PromptTemplate allows reusable, validated prompts
+    with placeholders. It ensures correct variable injection and works
+    seamlessly with chains.
+
+3.  Output Parsers Output parsers convert raw model outputs into usable
+    formats. Parsers discussed:
+
+-   StrOutputParser: Returns plain text.
+-   JSONOutputParser: Returns structured JSON.
+-   PydanticOutputParser: Returns validated Pydantic objects.
+
+4.  Structured Output Structured output is used when predictable,
+    machine-readable responses are required. Common use cases include:
+
+-   Data extraction
+-   APIs
+-   Agents
+
+5.  Chains Chains are workflows where multiple components are connected
+    together. They allow sequential, parallel, or conditional execution
+    of logic. A chain passes the output of one step as input to the
+    next.
+
+6.  Runnables Runnables are executable units in LangChain. Anything that
+    can be chained using the pipe operator (|) is a runnable. Examples:
+
+-   PromptTemplate
+-   Models
+-   OutputParsers
+-   RunnableParallel
+-   RunnableBranch
+
+7.  RunnableParallel RunnableParallel runs multiple chains at the same
+    time. It returns a dictionary where keys map to outputs. Keys must
+    match the input variables of the next prompt.
+
+8.  RunnableBranch RunnableBranch executes different chains based on
+    conditions. It works like if-else logic using lambdas.
+
+9.  Document Loaders Document loaders read data from different sources
+    like:
+
+-   TXT files
+-   PDFs
+-   Databases
+-   Cloud storage They convert data into LangChain Document objects.
+
+10. Document Object A Document object contains:
+
+-   page_content: the extracted text
+-   metadata: source information such as filename or page number
+
+This file is intended for testing LangChain TextLoader and document
+processing workflows.

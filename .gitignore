@@ -1,0 +1,8 @@
+# as this has a seperate git repo 
+Ekantik Project
+
+# env
+.env
+
+# vector db for YTChatBot
+vectorStore

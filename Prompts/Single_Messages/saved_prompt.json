@@ -1,0 +1,19 @@
+{
+    "name": null,
+    "input_variables": [
+        "text",
+        "v3",
+        "v4",
+        "variable1",
+        "variable2"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\n    You are a data analyst. Summarize this text in 3 bullet points: {text}\n    There will be multiple variables in this example to \n    demonstrate PromptTemplate workings :\n\n    Var1 : {variable1}\n    Var2 : {variable2}\n    Var3 : {v3}\n    Var4 : {v4}\n    ",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}
